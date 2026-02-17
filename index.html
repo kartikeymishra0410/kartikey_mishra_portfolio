@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartikey Mishra | CS Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#3b82f6', // Blue-500
+                        secondary: '#1e293b', // Slate-800
+                        accent: '#0f172a', // Slate-900
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a developer feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+        
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-accent text-slate-300 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-secondary/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-white tracking-tighter">KM<span class="text-primary">.</span></a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">About</a>
+                        <a href="#skills" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Skills</a>
+                        <a href="#projects" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Projects</a>
+                        <a href="#education" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Education</a>
+                        <a href="#contact" class="bg-primary hover:bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium transition-all">Contact Me</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-700 focus:outline-none">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-secondary border-b border-white/5" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#skills" class="block hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Skills</a>
+                <a href="#projects" class="block hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="#education" class="block hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Education</a>
+                <a href="#contact" class="block text-primary font-bold px-3 py-2 text-base">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-primary font-medium tracking-wide mb-4">HELLO, I'M</h2>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
+                Kartikey Mishra
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 mb-8 max-w-3xl mx-auto leading-relaxed">
+                Motivated Computer Science Undergraduate & Full-Stack Developer
+            </p>
+            <div class="flex items-center justify-center gap-2 text-slate-400 mb-10">
+                <i class="fas fa-map-marker-alt text-primary"></i>
+                <span>Kanpur, Uttar Pradesh</span>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="px-8 py-3 bg-primary hover:bg-blue-600 text-white font-semibold rounded-lg transition-all transform hover:-translate-y-1 shadow-lg shadow-blue-500/20">
+                    View Projects
+                </a>
+                <a href="https://drive.google.com/file/d/1du4Tnnb6dl1DXhl1CCrhYb8Xtf_zHof6/view?usp=drive_link" class="px-8 py-3 border border-slate-600 hover:border-white text-white font-semibold rounded-lg transition-all hover:bg-white/5">
+                    Download Resume <i class="fas fa-download ml-2"></i>
+                </a>
+            </div>
+
+            <div class="mt-16 animate-bounce">
+                <a href="#about" class="text-slate-500 hover:text-white transition-colors">
+                    <i class="fas fa-chevron-down text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">About Me</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto glass-card p-8 rounded-2xl shadow-xl">
+                <p class="text-lg leading-relaxed text-slate-300 text-center">
+                    I am a motivated <strong class="text-white">Computer Science undergraduate</strong> seeking opportunities to apply strong problem-solving abilities, full-stack development skills, and data structures knowledge in a growth-oriented organization. I am passionate about continuously enhancing my technical and professional expertise to build impactful solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Technical Skills</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Languages -->
+                <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4 text-blue-400">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Languages</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>C / C++</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>Python</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>JavaScript (ES6+)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>SQL</li>
+                    </ul>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center mb-4 text-green-400">
+                        <i class="fas fa-layer-group text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">MERN Stack</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>React.js</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>Node.js & Express</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>MongoDB</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>HTML5 & CSS3</li>
+                    </ul>
+                </div>
+
+                <!-- Tools -->
+                <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4 text-purple-400">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Tools</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>Git & GitHub</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>VS Code</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>Postman (implied)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>Vercel / Render</li>
+                    </ul>
+                </div>
+
+                <!-- Concepts -->
+                <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-colors">
+                    <div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center mb-4 text-orange-400">
+                        <i class="fas fa-brain text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">CS Concepts</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span>Data Structures</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span>Algorithms</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span>DBMS</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span>OOPS</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Education</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-8">
+                <!-- Degree -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary ring-4 ring-secondary"></div>
+                    <div class="bg-slate-800/50 p-6 rounded-lg hover:bg-slate-800 transition-all">
+                        <div class="flex flex-col md:flex-row justify-between mb-2">
+                            <h3 class="text-xl font-bold text-white">B.Tech in Computer Science & Engineering</h3>
+                            <span class="text-primary font-mono">2022 - 2026</span>
+                        </div>
+                        <h4 class="text-lg text-slate-300 mb-2">Pranveer Singh Institute of Technology, Kanpur</h4>
+                        <p class="text-sm text-slate-400">Score: <span class="text-white font-semibold">66.4%</span></p>
+                    </div>
+                </div>
+
+                <!-- 12th -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-500 ring-4 ring-secondary"></div>
+                    <div class="bg-slate-800/50 p-6 rounded-lg hover:bg-slate-800 transition-all">
+                        <div class="flex flex-col md:flex-row justify-between mb-2">
+                            <h3 class="text-xl font-bold text-white">Senior Secondary (XII) Science</h3>
+                            <span class="text-slate-400 font-mono">2020 - 2021</span>
+                        </div>
+                        <h4 class="text-lg text-slate-300 mb-2">Subhash Public Senior Sec School, Kanpur</h4>
+                        <p class="text-sm text-slate-400">Score: <span class="text-white font-semibold">60.8%</span></p>
+                    </div>
+                </div>
+
+                <!-- 10th -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-500 ring-4 ring-secondary"></div>
+                    <div class="bg-slate-800/50 p-6 rounded-lg hover:bg-slate-800 transition-all">
+                        <div class="flex flex-col md:flex-row justify-between mb-2">
+                            <h3 class="text-xl font-bold text-white">Secondary (X)</h3>
+                            <span class="text-slate-400 font-mono">2018 - 2019</span>
+                        </div>
+                        <h4 class="text-lg text-slate-300 mb-2">Subhash Public Senior Sec School, Kanpur</h4>
+                        <p class="text-sm text-slate-400">Score: <span class="text-white font-semibold">66%</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="glass-card rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-primary transition-colors">Detection of Cyberbullying on Social Media</h3>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/kartikeymishra0410/Detection-of-Cyberbullying-on-Social-Media" class="text-slate-400 hover:text-white" title="GitHub"><i class="fab fa-github text-xl"></i></a>
+                                <a href="#" class="text-slate-400 hover:text-white" title="Live Demo"><i class="fas fa-external-link-alt text-xl"></i></a>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">Python</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">BERT</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">Pandas</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">Matplotlib</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">scikit-learn</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800"> Jupyter Notebook</span>
+                        </div>
+                        <ul class="space-y-3 text-slate-300 mb-6 list-disc list-inside">
+                            <li>Designed a system to automatically identify instances of cyberbullying on social media.Applied Natural Language Processing (NLP) techniques for effective text classification. </li>
+                            <li> Utilized the BERT model to understand word context and detect harmful content.Used Pandas and Matplotlib to generate data visualizations and insights.</li>
+                            <li>Developed and tested the system using Jupyter Notebook.</li>
+                            <li><strong>Tools & Technologies:</strong> Python, BERT, Pandas, Matplotlib, scikit-learn, Jupyter Notebook.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-primary/10 transition-all duration-300 group">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-primary transition-colors">Object Detector From Image</h3>
+                            <div class="flex gap-2">
+                                <a href="https://github.com/kartikeymishra0410/Object-Detector-From-Image" class="text-slate-400 hover:text-white" title="GitHub"><i class="fab fa-github text-xl"></i></a>
+                                <a href="#" class="text-slate-400 hover:text-white" title="Live Demo"><i class="fas fa-external-link-alt text-xl"></i></a>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">MERN</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">OpenCV</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">COCO Dataset</span>
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-900/50 text-blue-200 border border-blue-800">YOLOv5</span>
+                        </div>
+                        <ul class="space-y-3 text-slate-300 mb-6 list-disc list-inside">
+                            <li>Developed an image-based object detection system using deep learning.</li>
+                            <li>Utilized a pre-trained YOLOv5 model for detecting and classifying multiple objects in static images.</li>
+                            <li> Implemented with Python,OpenCV,and PyTorch for efficient processing and visualization.</li>
+                            <li> <strong>Technologies Used:</strong> Python, OpenCV, PyTorch, YOLOv5, COCO Dataset.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="py-20 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Achievements & Certifications</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Achievements List -->
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-white/5">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-trophy text-yellow-500 mr-3"></i> Competitive Programming
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                            <div>
+                                <strong class="text-white block">LeetCode</strong>
+                                <span class="text-slate-400">Solved 500+ problems demonstrating strong DSA skills.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                            <div>
+                                <strong class="text-white block">HackerRank</strong>
+                                <span class="text-slate-400">Achieved 5-Star Coder status.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary mt-1 mr-3"></i>
+                            <div>
+                                <strong class="text-white block">STHIRA Competition</strong>
+                                <span class="text-slate-400">Semi-finalist (Certificate - UNISG).</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Certifications -->
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-white/5">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-certificate text-blue-400 mr-3"></i> Certifications
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-3 bg-slate-900/50 rounded-lg border border-slate-700">
+                            <i class="fab fa-hackerrank text-2xl text-green-500 mr-4"></i>
+                            <div>
+                                <div class="text-white font-semibold">Problem Solving (Intermediate)</div>
+                                <div class="text-xs text-slate-500">HackerRank</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-3 bg-slate-900/50 rounded-lg border border-slate-700">
+                            <i class="fab fa-hackerrank text-2xl text-green-500 mr-4"></i>
+                            <div>
+                                <div class="text-white font-semibold">Problem Solving (Basic)</div>
+                                <a href="https://www.hackerrank.com/certificates/a21b2c7cb892" class="text-slate-400 hover:text-White" target="_blank" title="Problem Solving (Basic) Certificate"><i class="fas fa-certificate text-xl"></i></a>
+                            </div>
+                                <div class="text-xs text-slate-500">HackerRank</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-3 bg-slate-900/50 rounded-lg border border-slate-700">
+                            <i class="fas fa-database text-2xl text-blue-500 mr-4"></i>
+                            <div>
+                                <div class="text-white font-semibold">SQL (Basic)</div>
+                                <div class="text-xs text-slate-500">HackerRank</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-accent relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-primary mx-auto rounded-full mb-8"></div>
+                <p class="text-slate-400">Feel free to reach out for opportunities or collaborations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <a href="mailto:kartikmishrag8@gmail.com" class="flex items-center p-6 bg-slate-800/50 rounded-xl hover:bg-slate-800 transition-colors group">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-sm text-slate-400 font-semibold uppercase tracking-wide">Email</h4>
+                            <p class="text-white text-lg break-all">kartikmishrag8@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+918576912393" class="flex items-center p-6 bg-slate-800/50 rounded-xl hover:bg-slate-800 transition-colors group">
+                        <div class="w-12 h-12 bg-green-500/10 rounded-full flex items-center justify-center text-green-500 group-hover:bg-green-500 group-hover:text-white transition-all">
+                            <i class="fas fa-phone-alt text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-sm text-slate-400 font-semibold uppercase tracking-wide">Phone</h4>
+                            <p class="text-white text-lg">+91-9336740939</p>
+                        </div>
+                    </a>
+
+                    <div class="flex gap-4 pt-4">
+                        <a href="https://www.linkedin.com/in/kartikey-mishra-1975a0250/" class="flex-1 py-3 bg-[#0077b5] text-white rounded-lg text-center font-medium hover:opacity-90 transition-opacity">
+                            <i class="fab fa-linkedin mr-2"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/kartikeymishra0410" class="flex-1 py-3 bg-[#333] text-white rounded-lg text-center font-medium hover:opacity-90 transition-opacity">
+                            <i class="fab fa-github mr-2"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Simple Form -->
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Thank you for reaching out! (This is a demo form)');">
+                    <div>
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-lg focus:outline-none focus:border-primary text-white placeholder-slate-500 transition-colors" required>
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-lg focus:outline-none focus:border-primary text-white placeholder-slate-500 transition-colors" required>
+                    </div>
+                    <div>
+                        <textarea rows="4" placeholder="Your Message" class="w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-lg focus:outline-none focus:border-primary text-white placeholder-slate-500 transition-colors" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg transition-all transform hover:-translate-y-1">
+                        Send Message <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary border-t border-white/5 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-slate-400 text-sm">
+                &copy; <span id="year"></span> Kartikey Mishra. All rights reserved.
+            </p>
+            <p class="text-slate-500 text-sm mt-2 md:mt-0 flex items-center">
+                Built with <i class="fas fa-heart text-red-500 mx-1"></i> and hosted on GitHub Pages
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Add scroll animation for Navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 0) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
